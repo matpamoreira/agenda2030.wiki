@@ -34,12 +34,16 @@ Viver uma longa vida.
 Desenvolvimento econômico com projeto social subjacente pode ser observado processo de ampliação da capacidade humana e das possibilidade de escolha e portanto uma expansão da liberdade.
 Índice de desenvolvimento humano (IDH) agrega o desenvolvimento ao crescimento. Composto por três indicadores, renda per capita, esperança de vida e taxa bruta de matrícula. São este para comportar a comparação entre o maior número de países.
 São elementos fundamentais para a economia, capital natural, trabalho humano e capital. Funcionando com uma relação entre eles, como vértices de um triângulo.
-Para Estudar
+
+### Para Estudar
 > Curva de kuznets x Thomas Piketty
 > Condição estacionaria
+
 ## Projetos
-Conteúdos
-Rio Dialogues
+
+### Conteúdos
+
+#### Rio Dialogues
 É aqui é possível identificarmos sobre o que as pessoas estão pensando em relação aos ODS.
 Perguntas atuais:
 O que significa desenvolvimento sustentável para você?
@@ -47,35 +51,46 @@ Como os jovens brasileiros podem ajudar na implementação dos Objetivos de Dese
 O que está acontecendo de interessante na sua vizinhança e comunidade que pode contribuir para o desenvolvimento sustentável?
 Tentar entender porque essa plataforma teve pouca adesão.
 https://www.riodialogues.org/
-The World We Want
+
+#### The World We Want
 Apresenta 4 principais áreas: LEARN, ENGAGE, VISUALIZE e IMPACT.
 Aprenseta as pergunta: Que mundo os jovens desejam?
 https://www.worldwewant2030.org/
-Indicadores
+
+#### Indicadores
 http://www.pnud.org.br/Docs/Acompanhando_Agenda2030-Subsidios_iniciais-Brasil.pdf
-Plataforma ODS
+
+#### Plataforma ODS
 http://plataformaods.org.br/
-Para Verificar
+
+#### Para Verificar
 http://www.un.org/millenniumgoals/2014%20MDG%20report/MDG%202014%20English%20web.pdf
 http://vote.myworld2015.org/#
-Visualização de Dados
-Atlas Brasil
+
+### Visualização de Dados
+
+#### Atlas Brasil
 Endereço: http://www.atlasbrasil.org.br/2013/
-The New York Times
+
+#### The New York Times
 The New York Times apresentação uma serie de trabalhos de visualização de dados utilizando infográficos, ou ferramentas interativas. Todos de grande qualidade.
 https://flowingdata.com/tag/new-york-times/
 http://www.nytimes.com/interactive/2015/us/year-in-interactive-storytelling.html
-Ministério do Desenvolvimento Social e Agrário
+
+#### Ministério do Desenvolvimento Social e Agrário
 Informações sobre os programas socais brasileiros, na matriz de informação social.
 http://aplicacoes.mds.gov.br/sagi-data/misocial/tabelas/mi_social.php
-Ranking dos Estados
+
+#### Ranking dos Estados
 Infográfico feito pela revista veja com dados dos estados.
 http://veja.abril.com.br/complemento/economia/ranking-dos-estados/infografico-ranking-estados.html
-Infográficos
+
+#### Infográficos
 http://visualoop.com/br/
 PNE
 http://www.observatoriodopne.org.br/
-Outros Exemplos
+
+#### Outros Exemplos
 http://truth-and-beauty.net/
 http://www.informationisbeautiful.net/
 http://www.informationisbeautifulawards.com/
