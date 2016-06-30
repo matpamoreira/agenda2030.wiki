@@ -7,8 +7,8 @@ Neste documento serão registras as referências para o desenvolvimento da plata
 ### Estudo da Arte
 Conteúdo sobre Desenvolvimento Sustentável
 #### Vídeos
->https://www.youtube.com/watch?v=MEpBU2CKjrc&list=PLX0_2_KiyIMXXDvvl6Pag3yTaF6VghW4n
-Sequência de vídeos do PNUD sobre o ODS na Colômbia.
+> https://www.youtube.com/watch?v=MEpBU2CKjrc&list=PLX0_2_KiyIMXXDvvl6Pag3yTaF6VghW4n
+Sequência de vídeos do PNUD sobre o ODS na Colômbia.````
 Gustavo Wilches: Relações não podem ser dadas apenas entre seres humanos, também precisamos considerar a natureza, os animais, a água, todo o meio ambiente.
 Consuelo Corredor: Diferença de formação entre pessoas mais pobre e mais ricas de 4 a 13 anos respectivamente. Isso influência diretamente nas condições de trabalho.
 1º componente é a informação.
